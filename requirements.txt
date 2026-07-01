@@ -1,0 +1,13 @@
+yfinance
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+pmdarima
+scikit-learn
+PyPortfolioOpt
+scipy
+jupyter
+ipykernel
+torch
